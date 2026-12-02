@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BritanniaNearbyFinderUIPlugin",
-            url: "https://mmi-api-team.s3.amazonaws.com/Mappls-SDKs/iOS_Legacy_Auth/BritanniaNearbyFinderUIPlugin/BritanniaNearbyFinderUIPlugin.xcframework-1.0.6.zip",
-            checksum: "a5a3b7a49031bc22ba3c85bf20a2d14bb43f09bdcef2f3b8df92d06504b20ed8"
+            url: "https://mmi-api-team.s3.amazonaws.com/Mappls-SDKs/iOS_Legacy_Auth/BritanniaNearbyFinderUIPlugin/BritanniaNearbyFinderUIPlugin.xcframework-1.0.7.zip",
+            checksum: "77a7de06e52177fbe956093365907850404f4098a01fbb0e23f29b4aa7bb8df2"
         )
     ]
 )

@@ -14,6 +14,7 @@ BritanniaNearby Plugin a Custom reusable iOS component that helps Britannia's de
 
 | Version | Dated | Description |
 | :------ | :---- | :---------- |
+| `1.0.7` | 02 Dec, 2026 | Added toggle to control outlet refresh on map pan and a search bar for Outlet Name/Outlet ID. Upgraded Mappls dependencies. |
 | `1.0.6` | 28 Sep, 2026 | Bug fixes and improvements. |
 | `1.0.5` | 28 Sep, 2026 | Fixed Authentication issue with app fingerprint |
 | `1.0.4` | 18 Aug, 2026 | Nearby Search API – 250-Meter Radius for Nearby Mode. |

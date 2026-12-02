@@ -4,6 +4,21 @@ All notable changes to **BritanniaNearbyFinderUIPlugin** are documented here.
 
 ---
 
+## 1.0.7 - 02 Dec, 2026
+
+### Added
+- Toggle switch on the map screen to control outlet refresh:
+  - **ON (default):** existing behaviour; outlets are fetched and populated as the map is dragged or panned.
+  - **OFF (controlled map view):** new outlets are no longer fetched when the map is dragged or panned.
+- Search bar to find rendered outlets by **Outlet Name** or **Outlet ID**, with an auto-suggest list. Selecting a suggestion opens that outlet's details.
+
+### Changed
+- Upgraded Mappls dependencies: `MapplsMap` 7.0.3, `MapplsAPICore` 1.1.1, `MapplsAPIKit` 2.0.40.
+- "Search this area" and "Back to Filter Results" button titles are now localized.
+- Closing an outlet's details restores the previously fetched outlets on the map instead of searching again.
+
+---
+
 ## 1.0.6 - 28 Sep, 2026
 
 ### Fixed
